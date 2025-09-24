@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch target="GlyphDefinition" action="add" id="Specialist">
+  <Definition>
+    <GlyphDefinition Id="Specialist" Cost="${MCM:com.omenofspecialists.mod/SlotsCost}" IsCustom="false">
+      <TokenVariables>
+        <TokenVariable Key="PerkId" Value="Specialist"/>
+      </TokenVariables>
+      <LocArguments>
+        <!-- This feeds {0} in the description -->
+        <LocalizedArgument Prefix="PerkName_" Value="PerkId"/>
+      </LocArguments>
+      <GlyphEffects>
+        <NativePerk PerkId="PerkId"/>
+      </GlyphEffects>
+    </GlyphDefinition>
+  </Definition>
+</Patch>
